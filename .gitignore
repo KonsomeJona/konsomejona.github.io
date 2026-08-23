@@ -67,3 +67,8 @@ node_modules/
 
 # dataconnect generated files
 .dataconnect
+
+# 2026-08-12: session mirrors are personal data and must never be committed. This repo is
+# GitHub Pages, i.e. public - a leak here is world-readable. They belong in ObsidianVault
+# on Google Drive only.
+.claude/sessions/
