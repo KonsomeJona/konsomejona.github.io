@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tunnel Drift — Privacy Policy</title>
+<style>
+body{font-family:system-ui,sans-serif;line-height:1.65;max-width:800px;margin:0 auto;padding:24px;color:#202938;background:#fff}h1,h2{line-height:1.25}h2{margin-top:2em}a{color:#075bb5}.updated{color:#526172}li{margin-bottom:.5em}
+</style>
+</head>
+<body>
+<main>
+<h1>Tunnel Drift — Privacy Policy</h1>
+<p class="updated">Last updated: September 8, 2026</p>
+<p>This policy describes Tunnel Drift for Wear OS (package <code>me.takohi.tunneldrift</code>), published by <strong>Takohi</strong>. Contact: <a href="mailto:konsomejona@gmail.com">konsomejona@gmail.com</a>.</p>
+<p>Tunnel Drift stores progress on your watch and uses Google services for online scores, usage analytics, crash diagnostics and in-app purchases. Some information leaves your watch automatically, including when you have not purchased Pro.</p>
+
+<h2>Information stored on your watch</h2>
+<p>The app stores settings, game statistics, achievements, score history, your generated or chosen nickname, a randomly generated player identifier, and purchase status. Purchase information can include a Google Play purchase token and a local purchase timestamp. A failed score submission can be saved locally for a later retry.</p>
+<p>When you select wrist tilt, the app uses watch motion sensors to control the ship. The game does not send raw motion-sensor readings in its leaderboard or custom analytics events.</p>
+
+<h2>Online scores and public player information</h2>
+<p>After a completed run, the app attempts to send your score, distance, nickname, random player identifier and Pro status to a Google Firebase Realtime Database. This applies to all players; buying Pro controls access to the leaderboard screen, not whether scores are submitted. The app can retry a pending submission on a later launch.</p>
+<p>The database stores each player's best score with their nickname, player identifier, Pro status and an update timestamp. Daily and all-time records also contain aggregate game counts, distances, high scores and top-player entries. This information powers rankings and shared game statistics.</p>
+<p><strong>Treat leaderboard information as public.</strong> Nicknames, scores, player identifiers and Pro status are not private account information. The leaderboard data is publicly readable through the service, even though the app limits its leaderboard screen to Pro users. Use a nickname that does not identify you personally.</p>
+
+<h2>Usage analytics</h2>
+<p>The app includes Google Analytics for Firebase. Our game events record run starts and ends, difficulty, selected ship and tunnel styles, scores, distance, levels reached and tutorial completion. These custom events do not include your player nickname or leaderboard identifier.</p>
+<p>The SDK also collects app usage and technical information automatically, including app-instance identifiers and device/app details. Depending on device availability and Google settings, it can collect advertising identifiers and derive approximate location from network information. These SDK identifiers are separate from the game's random leaderboard identifier. Analytics helps us understand gameplay and improve the app. See <a href="https://support.google.com/analytics/answer/11582702?hl=en">Google's Analytics data disclosure</a> and <a href="https://support.google.com/firebase/answer/6318039?hl=en">Firebase Analytics data collection</a>.</p>
+
+<h2>Crash diagnostics</h2>
+<p>Firebase Crashlytics collects crash reports, stack traces, installation identifiers and device/app information to help diagnose failures. With Analytics enabled, it can also receive activity breadcrumbs associated with a crash. See <a href="https://firebase.google.com/support/privacy">Firebase privacy and security information</a>.</p>
+
+<h2>Purchases</h2>
+<p>The optional Pro upgrade uses Google Play Billing. Google processes payment and provides purchase status and purchase tokens to the app so it can unlock or restore features. The app does not receive your full payment-card details. Your Pro status is also included in public leaderboard records. Google's handling of purchase and account information is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>Service providers and communications</h2>
+<p>Google processes information through Firebase and Google Play to provide the services described above. Network requests also expose connection information, such as an IP address, to the receiving service. These services may process data outside your country. Leaderboard requests use HTTPS; public leaderboard data remains public despite transport encryption.</p>
+<p>If you contact us by email, we receive your email address and the information you send so we can respond. External links open services with their own privacy policies.</p>
+
+<h2>Storage, retention and your choices</h2>
+<p>You can change your nickname and settings in the app and reset local game statistics. Clearing the app's storage removes its local data. Android backup and restore may preserve or restore some app data depending on your device and account settings.</p>
+<p>Resetting statistics, clearing storage or uninstalling does <strong>not</strong> delete previously submitted leaderboard records or data already processed by Google. The current leaderboard implementation has no automatic expiry or in-app deletion control. Its best-score records and daily/all-time aggregates can remain on the server. Analytics and crash-report retention follow the applicable Google service settings and policies; local resets do not change them.</p>
+<p>The current app does not provide an in-app switch to disable Analytics, Crashlytics or score submission. Device-level advertising settings may affect the identifiers available to Google. Blocking connectivity can prevent immediate network submissions, but pending information may be sent when connectivity returns.</p>
+<p>For questions or requests about access, correction or deletion, contact <a href="mailto:konsomejona@gmail.com">konsomejona@gmail.com</a> and identify the app and relevant nickname. A nickname alone may not uniquely identify a record; we may need additional information to locate data. Do not send payment-card details or passwords. Requests concerning Google account or payment records may also need to be made directly to Google. The rights available to you depend on applicable law.</p>
+
+<h2>Children and policy updates</h2>
+<p>The same technical data flows described here can occur whenever the app is used. Do not enter a child's real name or other identifying information as a nickname. A parent or guardian with concerns can contact us at the address above.</p>
+<p>Updates to this policy will be published on this page with a revised date.</p>
+</main>
+</body>
+</html>
