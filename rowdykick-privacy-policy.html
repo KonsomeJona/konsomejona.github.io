@@ -38,7 +38,7 @@ body{font-family:system-ui,sans-serif;line-height:1.65;max-width:800px;margin:0 
 <li><strong>On the same Wi-Fi:</strong> the two phones talk directly to each other. Nothing goes through our server once they have found each other there.</li>
 <li><strong>Over the internet:</strong> our server (rowdykick.takohi.me, Amazon Web Services, United States) gives the host a 4-letter code and puts the two phones in contact. To do so it uses the internet address (IP address) of each phone, and <strong>tells each phone the address of the other</strong> so that they can talk directly. When they cannot, it passes the match messages from one to the other.</li>
 <li><strong>What the messages contain:</strong> the version of the game, the team, the shirt, the buttons pressed and the state of the match. No name, no chat, no text you type other than the 4-letter code. These match messages are not encrypted.</li>
-<li><strong>What is kept:</strong> nothing about the players. Addresses and codes stay in the server’s memory while the match is open and are forgotten less than a minute after it goes quiet. The server only keeps a count of the total traffic of the month.</li>
+<li><strong>What is kept:</strong> nothing about the players. Addresses and codes stay in the server’s memory while the match is open and are forgotten less than a minute after it goes quiet. If nobody has joined yet, the code waits up to ten minutes, so that you can leave the game to send it. The server only keeps a count of the total traffic of the month.</li>
 </ul>
 <p>Give your code only to a person you know.</p>
 
@@ -55,7 +55,7 @@ body{font-family:system-ui,sans-serif;line-height:1.65;max-width:800px;margin:0 
 </ul>
 
 <h2>What stays on your device</h2>
-<p>Your progress and settings are saved in the app’s private storage. Takohi never receives this file. The time of your last feedback messages is also kept there, to limit how many can be sent. If device backup is turned on, Google’s backup service may include these files. Uninstalling the app deletes the copy on the device.</p>
+<p>Your progress and settings are saved in the app’s private storage. Takohi never receives this file. The time of your last feedback messages is also kept there, to limit how many can be sent. If device backup is turned on, Google’s backup service may include your progress and settings; the statistics number and the feedback times are left out. Uninstalling the app deletes the copy on the device.</p>
 <p>The app has no access to your location, contacts, camera, microphone or files.</p>
 
 <h2>Google Play</h2>
